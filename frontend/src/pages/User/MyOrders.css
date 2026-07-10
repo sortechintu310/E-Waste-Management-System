@@ -1,0 +1,24 @@
+/* ─── MY ORDERS PAGE ──────────────────────────────────────────────── */
+.my-orders-page { display: flex; flex-direction: column; height: 100%; }
+
+.mo-list { display: flex; flex-direction: column; gap: var(--space-4); overflow-y: auto; }
+
+.mo-card {
+  background: var(--color-bg-card); border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg); padding: var(--space-5);
+  transition: border-color var(--transition-fast);
+}
+.mo-card:hover { border-color: rgba(16, 185, 129, 0.15); }
+
+.mo-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-4); }
+.mo-product-link { display: flex; align-items: center; gap: var(--space-3); text-decoration: none; }
+.mo-thumb { width: 52px; height: 52px; border-radius: var(--radius-md); object-fit: cover; flex-shrink: 0; }
+.mo-name { font-size: var(--font-size-sm); font-weight: 600; color: var(--color-text-primary); }
+.mo-date { font-size: var(--font-size-xs); color: var(--color-text-muted); }
+.mo-amount { text-align: right; }
+.mo-price { display: block; font-size: var(--font-size-sm); font-weight: 700; color: var(--color-text-primary); }
+.mo-pts { display: block; font-size: var(--font-size-xs); color: #fbbf24; font-weight: 600; }
+
+@media (max-width: 640px) {
+  .mo-top { flex-direction: column; align-items: flex-start; gap: var(--space-3); }
+}
